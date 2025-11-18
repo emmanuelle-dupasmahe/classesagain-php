@@ -224,6 +224,7 @@ echo "<br>➡️ Total de personnages créés  : " . Personnage::getTotalPersonn
 
 echo "<br>👑 LE CHAMPION FINAL est : ".$champion."<br>";
 
+
 echo "<br><br>";
 
 ?>
